@@ -1,17 +1,68 @@
 
-Copyright (c) 2026 Arya Tambe
+HORIZON WEBSITE – ATTRIBUTION & PERMISSION LICENSE
+
+Copyright (c) 2026 Arya Tambe.
 
 Original Project: Horizon Website 2025–26
-Role: Technical Head & Lead Developer
 
-The original website was primarily developed by Arya Tambe.
-The repository contains contributions from additional
-team members.
+Original Development Team:
+- Arya Tambe – Lead Developer & Technical Head
+- Shreyash Jaiswal – Developer
 
-All rights in individual contributions remain with
-their respective copyright owners unless otherwise
-agreed in writing.
+1. OWNERSHIP
 
-No general permission to reuse, reproduce, modify,
-or redistribute the original work is granted by
-making this repository publicly accessible.
+The original Horizon 2025–26 website was developed
+primarily by Arya Tambe, with contributions from
+Shreyash Jaiswal and other team members.
+
+Each contributor retains the rights applicable to
+their respective original contributions, subject
+to any applicable agreements.
+
+2. PERMISSION REQUIRED
+
+No individual or organisation may reuse, reproduce,
+modify, adapt, distribute, or create derivative works
+based on copyright-protected material in this project
+without obtaining prior written permission from
+the relevant copyright holder(s).
+
+3. ATTRIBUTION REQUIREMENT
+
+Any authorised reuse, modification, adaptation, or
+derivative work must retain appropriate attribution.
+
+The following credits must be displayed visibly in
+the footer or credits section of the deployed project:
+
+"Originally Developed by:
+Arya Tambe – Lead Developer & Technical Head
+Shreyash Jaiswal – Developer
+Horizon 2025–26"
+
+The attribution must include a hyperlink to the
+original GitHub repository:
+
+https://github.com/Horizon-Tech-Team/Horizon-Website
+
+4. MODIFICATIONS
+
+Authorised modifications and derivative works must
+preserve the original developer credits.
+
+Additional developers may be credited for their
+respective contributions.
+
+5. THIRD-PARTY MATERIAL
+
+Third-party libraries, assets, dependencies, and
+other contributors' original work remain subject
+to their respective copyright and licensing terms.
+
+6. NO TRANSFER OF OWNERSHIP
+
+Permission to use this project does not constitute
+a transfer of copyright ownership.
+
+All rights not expressly granted remain reserved
+by their respective copyright holders.
